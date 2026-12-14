@@ -5,7 +5,7 @@
     --texto: #2b2b2b;
     --cinza: #8e8e8e;
     --aviso: #fff4e0;
-    --info: #eaeaf4;
+    --info: #000000;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, sans-serif; color: var(--texto); line-height: 1.5; }
